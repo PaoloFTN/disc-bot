@@ -42,7 +42,6 @@ npm install
 2. Edit `.env` and add your bot token:
    ```
    DISCORD_TOKEN=your_actual_bot_token_here
-   CLIENT_ID=your_client_id_here
    ```
 
 ### 4. Invite Bot to Your Server
